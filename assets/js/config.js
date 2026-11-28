@@ -108,11 +108,11 @@ window.ZYNAIDE_CONFIG = {
     institution: 'Informatics Institute of Technology, Sri Lanka',
     // photo: path to a portrait (e.g. 'assets/team/arshad.jpg'); shown in monochrome. linkedin: full profile URL.
     members: [
-      { name: 'Arshad Mazeer', role: 'Scrum Master & Developer', photo: '', linkedin: '' },
-      { name: 'Sandupama', role: 'Product Owner, UI/UX Lead & Developer', photo: '', linkedin: '' },
-      { name: 'Sithija', role: 'Developer', photo: '', linkedin: '' },
-      { name: 'Vidusha', role: 'AI/ML Lead & Developer', photo: '', linkedin: '' },
-      { name: 'Manasi', role: 'Documentation, Ethics, Marketing & Developer', photo: '', linkedin: '' }
+      { name: 'Arshad Mazeer', role: 'Scrum Master & Developer', photo: '', linkedin: 'https://www.linkedin.com/in/arshad-mazeer/' },
+      { name: 'Sandupama', role: 'Product Owner, UI/UX Lead & Developer', photo: '', linkedin: 'https://www.linkedin.com/in/sandupama-liyanagama/' },
+      { name: 'Sithija', role: 'Developer', photo: '', linkedin: 'https://www.linkedin.com/in/sithija-george-69414732b/' },
+      { name: 'Vidusha', role: 'AI/ML Lead & Developer', photo: '', linkedin: 'https://www.linkedin.com/in/vidusha-nethmina/' },
+      { name: 'Manasi', role: 'Documentation, Ethics, Marketing & Developer', photo: '', linkedin: 'https://www.linkedin.com/in/m-saundarya-70116b3b3/' }
     ]
   },
 
