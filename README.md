@@ -84,11 +84,25 @@ assets/js/config.js         ← edit this
 assets/js/emblem-geometry.js  emblem geometry (single source of truth)
 assets/js/emblem-gl.js      WebGL sculpture + awakening choreography (no libraries)
 assets/js/app.js            nav, reveals, agent network, portfolio, team, form
+assets/js/motion.js         smooth wheel scrolling, scroll progress, hero scroll effect, parallax
 assets/brand/               logo, icons, social image
+assets/partners/            ATP, IIT and CRI logos (Research Advisors strip)
 tools/                      asset generators (brand SVGs, OG image)
 ```
 
-## 7. Accessibility & performance notes
+## 7. Motion
+- **Pinned scroll scenes** (desktop and laptop screens at least 901px wide and 640px tall):
+  - **Hero:** the section stays in place while scrolling carries the emblem from Dormant to Awakened. Scrolling back up reverses it. The first signal plays by itself on load.
+  - **Technology:** the agent network stays in place while scrolling steps through Request, Coordination, Research, Feasibility, Review and Response.
+  - Both scenes use CSS `position: sticky` with normal scrolling underneath, so the keyboard, scrollbar and screen readers keep working.
+  - To make a scene longer or shorter, change `.hero-track { height }` or `.agents-track { height }` in `main.css` (in the "PINNED SCROLL SCENES" block).
+  - On phones, tablets and short screens, the scenes play normally without pinning.
+- **Custom cursor** (mouse and trackpad only): a dot and a trailing ring. The ring grows over links and buttons, turns dashed over the 3D emblem, and hides over text fields. It's set up in `motion.js`, with styles under "custom cursor" in `main.css`.
+- **Smooth scrolling** (`assets/js/motion.js`): mouse-wheel and trackpad scrolling glides on desktop, and in-page links ease to their section. Touch devices, the keyboard and scrollbar dragging keep normal browser scrolling. To switch smooth wheel scrolling off, remove the `motion.js` script tag from `index.html`. The scroll-triggered reveals still work without it.
+- **Scroll-triggered animation:** headings rise out of a mask, section labels draw a line, figures settle in, and the hero text drifts away as you scroll. These all run once, the first time each element comes into view.
+- **Everything is switched off** for visitors who have reduced motion turned on.
+
+## 8. Accessibility & performance notes
 - Semantic landmarks, skip link, keyboard-operable nav, mobile menu (Esc closes it, focus is contained), ARIA tabs for the agents (arrow keys, Home and End), and accessible form errors.
 - **Reduced motion:** the emblem renders once, fully awakened, with no reveal or flow animations.
 - **No WebGL:** an optimised SVG of the coloured emblem is shown instead.

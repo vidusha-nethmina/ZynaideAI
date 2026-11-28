@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Renders assets/brand/og-image.png (1200x630). Open via a local server and screenshot, see README. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400&family=Geist+Mono&family=Instrument+Serif:ital@1&display=swap">
+<style>
+ body{margin:0;width:1200px;height:630px;overflow:hidden;background:radial-gradient(55% 80% at 76% 50%,#302939,transparent 70%),#17141F;color:#F5F1EB;font-family:Geist,'Inter Display',Inter,sans-serif}
+ .grid{position:absolute;inset:0;background-image:repeating-linear-gradient(90deg,rgba(201,201,208,.05) 0 1px,transparent 1px 200px)}
+ .copy{position:absolute;left:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;width:560px}
+ .wm{width:250px;height:43px;background:#F5F1EB;-webkit-mask:url(../assets/brand/wordmark.png) left/contain no-repeat;margin-bottom:46px}
+ h1{font-weight:300;font-size:78px;line-height:.98;letter-spacing:-.045em;margin:0 0 26px}
+ h1 em{font-family:'Instrument Serif','Crimson Text',serif;font-weight:400;letter-spacing:-.01em}
+ p{font-family:'Geist Mono','DejaVu Sans Mono',monospace;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#C9C9D0;margin:0;display:flex;gap:14px;align-items:center}
+ p:before{content:'';width:36px;height:1px;background:#62DFE8}
+ canvas{position:absolute;right:40px;top:15px;width:600px;height:600px}
+</style></head><body><div class="grid"></div>
+<div class="copy"><div class="wm"></div><h1>Intelligence<br>in <em>Harmony.</em></h1><p>Intelligent AI agent platform</p></div>
+<canvas id="c"></canvas>
+<script src="../assets/js/emblem-geometry.js"></script><script src="../assets/js/emblem-gl.js"></script>
+<script>new ZynEmblemGL(document.getElementById('c'),{reducedMotion:true,dprCap:2});</script>
+</body></html>
